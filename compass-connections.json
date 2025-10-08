@@ -1,0 +1,26 @@
+{
+  "type": "Compass Connections",
+  "version": {
+    "$numberInt": "1"
+  },
+  "connections": [
+    {
+      "id": "73686b17-68e8-45a8-b01e-a308373a6cfb",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1759896461214"
+        }
+      },
+      "favorite": {
+        "name": "inventory"
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb+srv://inventory:leader12@cluster0.earrfsb.mongodb.net/",
+        "oidc": {
+          "serializedState": "eyJvaWRjUGx1Z2luU3RhdGVWZXJzaW9uIjoxLCJzdGF0ZSI6W119"
+        }
+      }
+    }
+  ]
+}
